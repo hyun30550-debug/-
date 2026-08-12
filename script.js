@@ -40,14 +40,25 @@ if(reveals.length){
   reveals.forEach(el => io.observe(el));
 }
 
-// form handling — submits to hidden iframe (Google Form) while showing a success message
+// form handling — submits to Netlify Forms via fetch, no page reload
 const form = document.getElementById('inquiry-form');
 if(form){
   const success = document.getElementById('form-success');
-  form.addEventListener('submit', function(){
-    // allow native submission to proceed into the hidden iframe (no preventDefault)
-    success.classList.add('show');
-    success.scrollIntoView({behavior:'smooth', block:'nearest'});
-    setTimeout(() => form.reset(), 300);
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(form);
+    fetch('/', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: new URLSearchParams(data).toString()
+    })
+    .then(() => {
+      success.classList.add('show');
+      success.scrollIntoView({behavior:'smooth', block:'nearest'});
+      form.reset();
+    })
+    .catch(() => {
+      alert('전송 중 문제가 발생했습니다. 전화로 문의해주세요: 010-1234-5678');
+    });
   });
 }

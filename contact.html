@@ -69,25 +69,26 @@
       <p class="hours"><strong>상담 가능 시간</strong> 평일 09:00 – 18:00 (주말·공휴일 휴무)</p>
     </div>
 
-    <form id="inquiry-form" action="https://docs.google.com/forms/d/e/1FAIpQLScgM5qMaAaatuN9zregMm-AFPtBIhb_gQPXuIekQi40vP8VuQ/formResponse" method="POST" target="hidden-submit-frame">
+    <form id="inquiry-form" name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact">
       <div class="form-success" id="form-success">문의가 접수되었습니다. 빠르게 연락드리겠습니다.</div>
       <div class="form-row">
         <div class="field">
           <label for="name">성함 *</label>
-          <input type="text" id="name" name="entry.1543191645" required placeholder="홍길동">
+          <input type="text" id="name" name="name" required placeholder="홍길동">
         </div>
         <div class="field">
           <label for="phone">연락처 *</label>
-          <input type="tel" id="phone" name="entry.1347323574" required placeholder="010-0000-0000">
+          <input type="tel" id="phone" name="phone" required placeholder="010-0000-0000">
         </div>
       </div>
       <div class="field">
         <label for="address">설치 위치</label>
-        <input type="text" id="address" name="entry.758673169" placeholder="예: 서울시 OO구 OO동 상가 1층">
+        <input type="text" id="address" name="address" placeholder="예: 서울시 OO구 OO동 상가 1층">
       </div>
       <div class="field">
         <label for="type">샷다 종류</label>
-        <select id="type" name="entry.1073550749">
+        <select id="type" name="type">
           <option value="">선택해 주세요</option>
           <option>스크린샷다</option>
           <option>수동 롤샷다</option>
@@ -100,12 +101,11 @@
       </div>
       <div class="field">
         <label for="message">문의 내용</label>
-        <textarea id="message" name="entry.1679353107" placeholder="설치 목적, 크기, 원하는 방문 일정 등을 자유롭게 남겨주세요."></textarea>
+        <textarea id="message" name="message" placeholder="설치 목적, 크기, 원하는 방문 일정 등을 자유롭게 남겨주세요."></textarea>
       </div>
       <button type="submit" class="submit-btn">문의하기</button>
       <p class="form-note">남겨주신 연락처로 담당자가 순차 연락드립니다.</p>
     </form>
-    <iframe name="hidden-submit-frame" style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;" aria-hidden="true"></iframe>
   </div>
 </section>
 
