@@ -40,14 +40,14 @@ if(reveals.length){
   reveals.forEach(el => io.observe(el));
 }
 
-// demo form handling
+// form handling — submits to hidden iframe (Google Form) while showing a success message
 const form = document.getElementById('inquiry-form');
 if(form){
   const success = document.getElementById('form-success');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
+  form.addEventListener('submit', function(){
+    // allow native submission to proceed into the hidden iframe (no preventDefault)
     success.classList.add('show');
-    form.reset();
     success.scrollIntoView({behavior:'smooth', block:'nearest'});
+    setTimeout(() => form.reset(), 300);
   });
 }
