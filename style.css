@@ -228,6 +228,8 @@ section{padding:100px 24px;}
 .hours strong{color:var(--navy-900);}
 
 form{background:var(--paper-2); border:1px solid var(--line); padding:36px;}
+.gform-wrap{background:var(--paper-2); border:1px solid var(--line); padding:8px; overflow:hidden;}
+.gform-wrap iframe{display:block; border:none;}
 .form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
 .field{display:flex; flex-direction:column; gap:7px; margin-bottom:18px;}
 .field label{font-size:13px; font-weight:700; color:var(--navy-900);}
