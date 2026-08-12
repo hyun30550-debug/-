@@ -40,17 +40,17 @@ if(reveals.length){
   reveals.forEach(el => io.observe(el));
 }
 
-// form handling — submits to Netlify Forms via fetch, no page reload
+// form handling — submits to Google Sheets via Apps Script, no page reload
 const form = document.getElementById('inquiry-form');
 if(form){
   const success = document.getElementById('form-success');
+  const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw8vtjrBJzWW-RMVMZKzbpzN7uhlveb4Ex5O8XSYWyFlxUDF8TPs9gl_9Q8vIlKzQ-D/exec';
   form.addEventListener('submit', function(e){
     e.preventDefault();
     const data = new FormData(form);
-    fetch('/', {
+    fetch(GOOGLE_SCRIPT_URL, {
       method: 'POST',
-      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-      body: new URLSearchParams(data).toString()
+      body: data
     })
     .then(() => {
       success.classList.add('show');
