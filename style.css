@@ -147,8 +147,17 @@ body.home header:not(.scrolled) .hamburger-btn span{background:#fff;}
   position:relative; height:100vh; min-height:640px; overflow:hidden;
   background:#0A0E14 url('hero-bg.jpg') center center / cover no-repeat;
 }
-.hero-scrim{position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,23,46,0.05) 0%, rgba(8,23,46,0.35) 100%);}
+.hero-scrim{
+  position:absolute; inset:0;
+  background:
+    linear-gradient(180deg, rgba(8,23,46,0.05) 0%, rgba(8,23,46,0.45) 100%),
+    linear-gradient(90deg, rgba(8,23,46,0.82) 0%, rgba(8,23,46,0.55) 38%, rgba(8,23,46,0) 62%);
+}
 .hero-inner{position:relative; z-index:2; height:100%; max-width:1180px; margin:0 auto; padding:0 24px; display:flex; flex-direction:column; justify-content:flex-end; padding-bottom:12vh;}
+.hero-heading{max-width:640px; margin-bottom:30px;}
+.hero-heading h1{font-size:clamp(28px,4.2vw,52px); font-weight:900; color:#fff; line-height:1.28; letter-spacing:-0.5px;}
+.hero-heading h1 .accent{color:var(--blue-500);}
+.hero-heading p{margin-top:16px; color:rgba(255,255,255,0.88); font-size:clamp(14px,1.6vw,16px); line-height:1.65; font-weight:400;}
 .hero-cta-row{display:flex; gap:14px; flex-wrap:wrap;}
 .hero-slide-count{position:absolute; left:24px; bottom:26px; z-index:3; display:flex; align-items:baseline; gap:6px; font-size:14px; color:rgba(255,255,255,0.75); font-weight:500;}
 .hero-slide-count .cur{color:var(--accent-green); font-size:20px; font-weight:900;}
