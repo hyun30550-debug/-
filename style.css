@@ -227,6 +227,10 @@ section{padding:100px 24px;}
 .hours{font-size:14px; color:var(--gray);}
 .hours strong{color:var(--navy-900);}
 
+.kakao-block{background:var(--paper-2); border:1px solid var(--line); padding:20px 22px;}
+.kakao-block .label{font-size:12px; letter-spacing:1px; color:var(--gray); text-transform:uppercase; margin-bottom:10px;}
+.kakao-block .btn{display:inline-block;}
+
 form{background:var(--paper-2); border:1px solid var(--line); padding:36px;}
 .form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
 .field{display:flex; flex-direction:column; gap:7px; margin-bottom:18px;}
@@ -234,6 +238,10 @@ form{background:var(--paper-2); border:1px solid var(--line); padding:36px;}
 .field input, .field select, .field textarea{border:1px solid var(--line); padding:13px 14px; font-size:14.5px; font-family:inherit; background:var(--paper); color:var(--ink);}
 .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--blue-600); outline-offset:1px; background:var(--paper-2);}
 .field textarea{resize:vertical; min-height:110px;}
+.privacy-consent{margin-bottom:18px;}
+.privacy-notice{font-size:12px; color:var(--gray); line-height:1.6; background:var(--paper); border:1px solid var(--line); padding:12px 14px; margin-bottom:10px;}
+.consent-check{display:flex; align-items:flex-start; gap:8px; font-size:13.5px; color:var(--ink); cursor:pointer;}
+.consent-check input{margin-top:3px;}
 .submit-btn{width:100%; padding:17px; background:var(--navy-900); color:#fff; font-weight:700; font-size:15px; border:none; cursor:pointer; letter-spacing:0.3px; transition:background 0.2s ease;}
 .submit-btn:hover{background:var(--blue-600);}
 .form-note{font-size:12.5px; color:var(--gray); margin-top:14px;}
