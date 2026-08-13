@@ -44,7 +44,7 @@ if(reveals.length){
 const form = document.getElementById('inquiry-form');
 if(form){
   const success = document.getElementById('form-success');
-  const GOOGLE_SCRIPT_URL = '{{GOOGLE_SCRIPT_URL}}'; // 고객별 구글시트 배포 URL로 교체하세요
+  const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz4dXcV2gjQlcdXikTd5mM9M9Zw_TA6dzVw27gCqsV_iuBkSgXBSgkk_wu-js4bk9id/exec';
   form.addEventListener('submit', function(e){
     e.preventDefault();
     const data = new FormData(form);
